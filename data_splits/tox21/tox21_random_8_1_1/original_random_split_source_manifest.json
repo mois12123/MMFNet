@@ -1,0 +1,51 @@
+{
+  "source_split_name": "dataset/Tox21/data_splits/tox21_random_8_1_1/",
+  "source_zip": "dataset.zip",
+  "smiles_field": "smiles",
+  "task": "multilabel",
+  "target_column_mapping": {
+    "NR-AR": "TARGET_NR-AR",
+    "NR-AR-LBD": "TARGET_NR-AR-LBD",
+    "NR-AhR": "TARGET_NR-AhR",
+    "NR-Aromatase": "TARGET_NR-Aromatase",
+    "NR-ER": "TARGET_NR-ER",
+    "NR-ER-LBD": "TARGET_NR-ER-LBD",
+    "NR-PPAR-gamma": "TARGET_NR-PPAR-gamma",
+    "SR-ARE": "TARGET_SR-ARE",
+    "SR-ATAD5": "TARGET_SR-ATAD5",
+    "SR-HSE": "TARGET_SR-HSE",
+    "SR-MMP": "TARGET_SR-MMP",
+    "SR-p53": "TARGET_SR-p53"
+  },
+  "source_sha256": {
+    "train.csv": "6273166f84d9d23ffae270b2090c81e41ece1a1d338bc76d5feb77e85c26c0b0",
+    "val.csv": "9fa7de2ca61215eb6af1c23dc6e73734062a5c32c677d3fb2bdc6bdc94fa4f3b",
+    "test.csv": "4f870048afcdae5f9106b6f15da868f43c40bcfce20e44175b2ad676f7d83476"
+  },
+  "counts_source": {
+    "train": 6264,
+    "valid": 783,
+    "test": 784
+  },
+  "counts_converted": {
+    "train": 6257,
+    "valid": 782,
+    "test": 784
+  },
+  "excluded_records": {
+    "train": 7,
+    "valid": 1,
+    "test": 0
+  },
+  "canonical_duplicated_within": {
+    "train": 0,
+    "valid": 0,
+    "test": 0
+  },
+  "canonical_overlap_across": {
+    "train_valid": 0,
+    "train_test": 0,
+    "valid_test": 0
+  },
+  "note": "Unparseable molecules excluded without changing train/val/test membership of other rows. Originals are never re-split."
+}
