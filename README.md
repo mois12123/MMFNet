@@ -1,0 +1,1 @@
+# MMFNet-A-Multimodal-and-Multiscale-Network-with-Fractal-Modulation-for-Molecular-Property-Prediction
